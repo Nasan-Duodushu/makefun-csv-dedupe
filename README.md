@@ -9,7 +9,7 @@ linear whole-line csv dedupe in node
 ## Run it
 
 ```sh
-node main.mjs
+node main.ts
 ```
 
 ---
